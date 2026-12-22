@@ -26,6 +26,7 @@ Vortex réutilise :
    SOFTWARE.
 
 2. Winapp2.ini, base de règles (data/Winapp2.ini), licence CC-BY-SA-4.0
+   Version de FluentCleaner, modifiée : règles sur les mots de passe et quelques outils retirées
    https://github.com/MoscaDotTo/Winapp2
 
 3. Inter, police de caractères : voir Inter-LICENSE.txt
