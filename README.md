@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-60A5FA?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/installation-aucune-34D399?style=flat-square" alt="Aucune installation">
-  <img src="https://img.shields.io/badge/taille-~2%2C3%20Mo-FBBF24?style=flat-square" alt="~2,3 Mo">
+  <img src="https://img.shields.io/badge/taille-~1%2C7%20Mo-FBBF24?style=flat-square" alt="~1,7 Mo">
   <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-8B5CF6?style=flat-square" alt="Français">
 </p>
 
@@ -38,7 +38,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>🪶 Léger</h3>
-      Un seul fichier de ~2,3 Mo, rien à installer. Pas de pub, pas de compte, pas de version payante.
+      Un seul fichier de ~1,7 Mo, rien à installer. Pas de pub, pas de compte, pas de version payante.
     </td>
   </tr>
 </table>
