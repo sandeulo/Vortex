@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9chargement-bient%C3%B4t%20disponible-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Téléchargement bientôt disponible">
+  <a href="https://github.com/sandeulo/Vortex/releases/latest/download/Vortex.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Vortex.exe-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
 
 ## 🚀 Démarrer en 30 secondes
 
-1. **Télécharge `Vortex.exe`** (bientôt disponible ici) et lance-le.
+1. **[Télécharge `Vortex.exe`](https://github.com/sandeulo/Vortex/releases/latest/download/Vortex.exe)** et lance-le.
 2. Clique sur **Analyser mon PC**. L'analyse ne supprime rien.
 3. Regarde ce qui est coché : seul ce qui est **sûr** l'est d'avance.
 4. Clique sur **Nettoyer**, relis le résumé, confirme.
@@ -198,10 +198,12 @@ Vortex te propose la nouvelle version tout seul. Tu peux aussi cliquer sur <b>Mi
 - [Winapp2](https://github.com/MoscaDotTo/Winapp2) (licence CC BY-SA 4.0), la base de règles de nettoyage
 - [Inter](https://rsms.me/inter/) (licence OFL), la police de l'interface
 
+Les textes des licences sont dans [LICENCES.txt](LICENCES.txt) et [Inter-LICENSE.txt](Inter-LICENSE.txt).
+
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9chargement-bient%C3%B4t%20disponible-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Téléchargement bientôt disponible">
+  <a href="https://github.com/sandeulo/Vortex/releases/latest/download/Vortex.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
   <br><br>
-  <sub>Windows 10 / 11 · aucune installation</sub>
+  <sub>Windows 10 / 11 · aucune installation · <a href="https://github.com/sandeulo/Vortex/releases">historique des versions</a></sub>
 </p>
